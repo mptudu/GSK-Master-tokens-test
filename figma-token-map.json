@@ -1,0 +1,36 @@
+{
+  "defaultFile": "Master/token.json",
+  "defaultMode": "Mode 1",
+  "keyPrefix": "USXF/GSK/Global.color",
+  "failOnProblems": false,
+  "missingValue": "#",
+  "emptyValue": "#",
+  "tokens": [
+    { "figma": "Element Colors/brand primary 01 *", "key": "primary.01" },
+    { "figma": "Element Colors/brand primary 02", "key": "primary.02" },
+    { "figma": "Element Colors/brand primary 03", "key": "primary.03" },
+    { "figma": "Element Colors/brand secondary 01 *", "key": "secondary.01" },
+    { "figma": "Element Colors/brand secondary 02", "key": "secondary.02" },
+    { "figma": "Element Colors/brand secondary 03", "key": "secondary.03" },
+    { "figma": "Element Colors/brand tertiary 03 (accent) *", "key": "accent.01" },
+
+    { "figma": "Text Base Colors/text brand *", "key": "text.brand" },
+    { "figma": "Text Base Colors/text default *", "key": "text.01" },
+    { "figma": "Text Base Colors/text medium *", "key": "text.02" },
+    { "figma": "Text Base Colors/text low *", "key": "text.03" },
+
+    { "figma": "Icon Colors/icon alpha *", "key": "placeholder.01" },
+    { "figma": "Icon Colors/icon beta *", "key": "placeholder.02" },
+    { "figma": "Icon Colors/icon gamma", "key": "placeholder.03" },
+    { "figma": "Icon Colors/icon delta (accent)", "key": "placeholder.04" },
+
+    { "figma": "Background Colors/background dark", "key": "theme.dark" },
+    { "figma": "Background Colors/background medium", "key": "theme.medium" },
+    { "figma": "Background Colors/background bright", "key": "theme.bright" },
+    { "figma": "Background Colors/background light *", "key": "theme.light" },
+
+    { "figma": "Element Colors/brand primary 01 *", "key": "opacity.button tertiary 01", "format": "rgba-keep-alpha" },
+    { "figma": "Element Colors/brand primary 01 *", "key": "opacity.button tertiary 02", "format": "rgba-keep-alpha" },
+    { "figma": "Element Colors/brand primary 01 *", "key": "opacity.button tertiary 03", "format": "rgba-keep-alpha" }
+  ]
+}
