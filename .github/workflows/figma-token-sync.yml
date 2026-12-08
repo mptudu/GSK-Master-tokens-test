@@ -1,0 +1,35 @@
+name: Figma token sync
+
+# Runs when someone uploads a Figma export into figma-export/ on any branch except main.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - "figma-export/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Update only the mapped color values
+        id: sync
+        run: node .github/scripts/sync-figma-tokens.mjs
+
+      - name: Commit the changes to this branch
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "figma-token-sync[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ${{ steps.sync.outputs.files }}
+          git commit -m "chore(tokens): sync colors from Figma"
+          git push
