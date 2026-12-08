@@ -83,8 +83,7 @@ for (const file of fs.readdirSync(EXPORT_DIR)) {
   }
   const realMode = data?.$extensions?.["com.figma.modeName"] || mode;
   figma[realMode] = flatten(data, "", {});
-  console.log(`  mode name inside file: "${realMode}"`);
-  console.log(`Read ${Object.keys(figma[mode]).length} colors from ${file} (mode "${mode}")`);
+  console.log(`Read ${Object.keys(figma[realMode]).length} colors from ${file} (mode "${realMode}")`);
 }
 if (Object.keys(figma).length === 0) fail("No .json files in figma-export/.");
 
